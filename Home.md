@@ -2,6 +2,8 @@ Welcome to the Git-interview-Questions wiki!
 
 
 1.* What is Version Control System?
+
+
 Version Control System (VCS) is a tool that helps manage changes to source code over time. Here’s a breakdown of what it is and why it’s essential:
 
 Purpose:
