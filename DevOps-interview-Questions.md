@@ -1,4 +1,40 @@
 1. Check nginx service is running and restart the service if its not running.
+Using systemctl:
+
+sh
+sudo systemctl status nginx
+This command will show you the current status of the NGINX service. If it's running, you'll see "active (running)"2. If it's not running, you might see "inactive (dead)" or "failed".
+
+Using ps command:
+
+sh
+ps aux | grep nginx
+This command lists all NGINX processes. If NGINX is running, you'll see NGINX-related processes in the output3.
+
+Using netstat:
+
+sh
+sudo netstat -tulpn | grep nginx
+This command checks if NGINX is listening on its default port (usually 80).
+
+Restart NGINX Service
+To restart NGINX:
+
+sh
+sudo systemctl restart nginx
+This command stops and then starts the NGINX service.
+
+To start NGINX:
+
+sh
+sudo systemctl start nginx
+This command starts the NGINX service if it's not running.
+
+To stop NGINX:
+
+sh
+sudo systemctl stop nginx
+This command stops the NGINX service if it's running
 2. Parse a JSON file to extract required output with pokemon.
 3. 
 4. Schedule a cron every 30 seconds.
